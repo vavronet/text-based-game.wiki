@@ -1,7 +1,5 @@
 1. Register the user (name avatar)
-2. Introduce the person to the game (what mission is and what you have to do)
-3. State the stats of the main character (You have 10 HP to the max) Explain Item and Attack when in battle
-4. Tell the person where you start: there will be at least 2 levels; A, B - the person starts at A and once they finish it they go to B and then finally to the final boss - each level has 1 monster or opponent that you have to defeat
+2. Introduce the person to the game (what mission is and what you have to do). State the stats of the main character (You have 10 HP to the max) Explain Item and Attack when in battle. Tell the person where you start: there will be at least 2 levels; A, B - the person starts at A and once they finish it they go to B and then finally to the final boss - each level has 1 monster or opponent that you have to defeat
 5. Character enters Level A and Boss X is introduced: They have a short introduction and then its your turn to act - this will also state the boss's stats: 5 HP and 1 ATTACK (so you every round that you are not dead, you get 1 less HP)
 6. You can either FIGHT or get an ITEM -- fighting will make it so that you deal 5 HP to the boss every round; acting will make it so that you can increase your HP if you are about to die (you start with one health item that does 2 HP and you acquire more after you defeat the monsters)
 7. Two outcomes -- You die you start over all the way back from the beginning, or you win the battle and go on forward to Level B.
