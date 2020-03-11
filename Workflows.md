@@ -1,3 +1,5 @@
+![Diagram](https://drive.google.com/open?id=1qMhSfnr_G_OxTzoJtu55FwTY_-QiCKa7)
+
 1. Register the user (name avatar)
 2. Introduce the person to the game (what mission is and what you have to do). State the stats of the main character (You have 10 HP to the max) Explain Attack when in battle. Tell the person where you start: there will be at least 2 levels; A, B - the person starts at A and once they finish it they go to B and then finally to the final boss - each level has 1 monster or opponent that you have to defeat. (You have 10 turns to defeat the enemy -- every time you hit the enemy there, the amount of damage you deal to them is a random number between 0 and 10 - the probability that the damage you deal is bigger than 5 is greater than a lower number.)
 3. Character enters Level A and Boss X is introduced: They have a short introduction and then its your turn to act - this will also state the boss's stats (The damage they do has a greater probability of doing low damage than high.)
