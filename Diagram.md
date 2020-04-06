@@ -1,1 +1,1 @@
-![](assets/text_based_game_workflow.jpg)
+![diagram](assets/text_based_game_workflow.jpg)
