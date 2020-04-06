@@ -1,1 +1,1 @@
-![](assets/text_based_game_workflow.jpg)
+![Diagarm](https://github.com/vavronet/text-based-game/assets/text_based_game_workflow.jpg)
